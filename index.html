@@ -3,28 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Privacy Policy - Digital Tasbeeh</title>
+  <meta name="description" content="Privacy Policy for Digital Tasbeeh app." />
 
   <style>
     :root {
-      --bg: #f6f3ea;
+      --bg: #f7f4ec;
       --card: #ffffff;
       --text: #1f2933;
-      --muted: #5f6c7b;
+      --muted: #5f6b7a;
       --primary: #0f766e;
       --primary-dark: #115e59;
+      --primary-soft: #ecfdf5;
       --border: #e5e7eb;
-      --soft: #ecfdf5;
+      --shadow: 0 18px 45px rgba(15, 118, 110, 0.12);
     }
 
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: linear-gradient(135deg, #f6f3ea 0%, #ecfdf5 100%);
+      background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, 0.12), transparent 34%),
+        linear-gradient(135deg, #f7f4ec 0%, #eefdf5 100%);
       color: var(--text);
       line-height: 1.7;
     }
@@ -36,51 +45,95 @@
     }
 
     .container {
-      max-width: 900px;
+      max-width: 980px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      box-shadow: 0 20px 50px rgba(15, 118, 110, 0.12);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
       overflow: hidden;
     }
 
     .hero {
-      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-      color: #ffffff;
-      padding: 42px 32px;
+      padding: 48px 32px;
       text-align: center;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px 14px;
+      margin-bottom: 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
     }
 
     .hero h1 {
-      margin: 0 0 10px;
-      font-size: 36px;
+      margin: 0;
+      font-size: 40px;
       line-height: 1.2;
     }
 
     .hero p {
-      margin: 0;
-      font-size: 16px;
-      opacity: 0.92;
+      max-width: 680px;
+      margin: 14px auto 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 17px;
+    }
+
+    .last-updated {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: rgba(255, 255, 255, 0.95);
+      font-size: 14px;
     }
 
     .content {
-      padding: 34px 32px 42px;
+      padding: 36px 34px 44px;
     }
 
     .notice {
-      background: var(--soft);
-      border: 1px solid #bbf7d0;
-      border-radius: 14px;
-      padding: 16px 18px;
+      padding: 18px 20px;
       margin-bottom: 28px;
+      border: 1px solid #bbf7d0;
+      border-radius: 16px;
+      background: var(--primary-soft);
       color: #14532d;
+      font-weight: 600;
+    }
+
+    .toc {
+      padding: 20px;
+      margin-bottom: 34px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: #fafafa;
+    }
+
+    .toc h2 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .toc ul {
+      columns: 2;
+      margin-bottom: 0;
     }
 
     h2 {
-      font-size: 22px;
-      margin: 30px 0 10px;
+      margin: 32px 0 10px;
       color: var(--primary-dark);
+      font-size: 24px;
+      line-height: 1.3;
     }
 
     p {
@@ -98,27 +151,13 @@
       margin-bottom: 8px;
     }
 
-    .date {
-      display: inline-block;
-      margin-top: 8px;
-      padding: 8px 14px;
-      background: rgba(255, 255, 255, 0.16);
-      border-radius: 999px;
-      font-size: 14px;
-    }
-
-    .footer {
-      border-top: 1px solid var(--border);
-      padding: 22px 32px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-      background: #fafafa;
+    strong {
+      color: var(--text);
     }
 
     a {
       color: var(--primary);
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
     }
 
@@ -126,29 +165,75 @@
       text-decoration: underline;
     }
 
-    @media (max-width: 600px) {
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0 30px;
+    }
+
+    .summary-card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: #ffffff;
+    }
+
+    .summary-card h3 {
+      margin: 0 0 8px;
+      color: var(--primary-dark);
+      font-size: 17px;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .footer {
+      padding: 24px 32px;
+      border-top: 1px solid var(--border);
+      background: #fafafa;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
       .page {
         padding: 20px 12px;
       }
 
       .hero {
-        padding: 34px 20px;
+        padding: 38px 20px;
       }
 
       .hero h1 {
-        font-size: 28px;
+        font-size: 30px;
+      }
+
+      .hero p {
+        font-size: 15px;
       }
 
       .content {
-        padding: 26px 20px 34px;
+        padding: 28px 20px 36px;
+      }
+
+      .toc ul {
+        columns: 1;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
       }
 
       h2 {
-        font-size: 20px;
+        font-size: 21px;
       }
 
       .footer {
-        padding: 20px;
+        padding: 22px 18px;
       }
     }
   </style>
@@ -158,84 +243,246 @@
   <main class="page">
     <section class="container">
       <header class="hero">
+        <div class="hero-badge">Digital Tasbeeh App</div>
         <h1>Privacy Policy</h1>
-        <p>Digital Tasbeeh App</p>
-        <span class="date">Last updated: June 23, 2026</span>
+        <p>
+          This Privacy Policy explains how Digital Tasbeeh handles information, app storage,
+          permissions, and user privacy.
+        </p>
+        <span class="last-updated">Last updated: June 23, 2026</span>
       </header>
 
       <div class="content">
         <div class="notice">
-          Digital Tasbeeh is designed as a simple and private Tasbeeh counter app. We do not collect, sell, or share your personal data.
+          Digital Tasbeeh is designed to be simple and private. We do not collect, sell, rent,
+          or share your personal information.
         </div>
 
-        <h2>1. Introduction</h2>
-        <p>
-          This Privacy Policy explains how Digital Tasbeeh handles user information. By using the app, you agree to the terms described in this policy.
-        </p>
+        <section class="summary-grid" aria-label="Privacy summary">
+          <div class="summary-card">
+            <h3>No Account Required</h3>
+            <p>You can use the app without creating an account or providing personal details.</p>
+          </div>
 
-        <h2>2. Information We Collect</h2>
-        <p>
-          Digital Tasbeeh does not collect personal information such as your name, email address, phone number, location, contacts, photos, or messages.
-        </p>
+          <div class="summary-card">
+            <h3>Local Storage Only</h3>
+            <p>Your Tasbeeh counts and preferences are stored on your own device.</p>
+          </div>
 
-        <h2>3. Local App Data</h2>
-        <p>
-          The app may save your Tasbeeh counts, selected Dhikr, targets, custom Tasbeeh entries, and theme preference on your own device using local storage.
-        </p>
-        <ul>
-          <li>This data stays on your device.</li>
-          <li>This data is not sent to any server.</li>
-          <li>This data is not shared with any third party.</li>
-          <li>You can clear this data by resetting the app or clearing your browser/app storage.</li>
-        </ul>
+          <div class="summary-card">
+            <h3>No Selling Data</h3>
+            <p>We do not sell, trade, or share user data with third parties.</p>
+          </div>
+        </section>
 
-        <h2>4. Custom Tasbeeh Entries</h2>
-        <p>
-          If you add custom Tasbeeh text, it is stored only on your device. We do not access or upload your custom entries.
-        </p>
+        <nav class="toc">
+          <h2>Contents</h2>
+          <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#information-we-collect">Information We Collect</a></li>
+            <li><a href="#local-storage">Local Storage</a></li>
+            <li><a href="#custom-tasbeeh">Custom Tasbeeh Entries</a></li>
+            <li><a href="#permissions">App Permissions</a></li>
+            <li><a href="#third-party">Third-Party Services</a></li>
+            <li><a href="#ads">Advertising</a></li>
+            <li><a href="#children">Children’s Privacy</a></li>
+            <li><a href="#security">Data Security</a></li>
+            <li><a href="#retention">Data Retention and Deletion</a></li>
+            <li><a href="#changes">Policy Updates</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
 
-        <h2>5. Vibration Permission</h2>
-        <p>
-          The app may use your device’s vibration feature to provide tap feedback or target completion feedback. This feature does not collect any personal data.
-        </p>
+        <section id="introduction">
+          <h2>1. Introduction</h2>
+          <p>
+            Digital Tasbeeh is a digital counter app created to help users count Dhikr and Tasbeeh,
+            such as SubhanAllah, Alhamdulillah, Allahu Akbar, Astaghfirullah, Durood Shareef,
+            and custom Tasbeeh entries.
+          </p>
+          <p>
+            This Privacy Policy describes how the app handles information when you use it. By using
+            Digital Tasbeeh, you agree to the practices described in this policy.
+          </p>
+        </section>
 
-        <h2>6. Internet and Account Requirement</h2>
-        <p>
-          Digital Tasbeeh does not require account registration, login, or personal profile creation. The app can work without collecting user identity information.
-        </p>
+        <section id="information-we-collect">
+          <h2>2. Information We Collect</h2>
+          <p>
+            Digital Tasbeeh does not collect personal information from users.
+          </p>
+          <p>We do not collect:</p>
+          <ul>
+            <li>Name</li>
+            <li>Email address</li>
+            <li>Phone number</li>
+            <li>Location</li>
+            <li>Contacts</li>
+            <li>Photos or media files</li>
+            <li>Messages</li>
+            <li>Payment information</li>
+            <li>Device ID for tracking or advertising</li>
+          </ul>
+        </section>
 
-        <h2>7. Third-Party Services</h2>
-        <p>
-          Digital Tasbeeh does not use third-party analytics, advertising networks, tracking tools, or external data collection services.
-        </p>
+        <section id="local-storage">
+          <h2>3. Local Storage and App Data</h2>
+          <p>
+            Digital Tasbeeh may save certain app data on your device to improve your experience.
+            This data is stored locally and is not uploaded to our servers.
+          </p>
+          <p>The app may store:</p>
+          <ul>
+            <li>Your current Tasbeeh count</li>
+            <li>Daily Tasbeeh progress</li>
+            <li>Selected Tasbeeh or Dhikr</li>
+            <li>Target count settings</li>
+            <li>Custom Tasbeeh entries added by you</li>
+            <li>Theme preference, such as light mode or dark mode</li>
+          </ul>
+          <p>
+            This information stays on your device. We do not access, transfer, sell, or share this
+            locally stored data.
+          </p>
+        </section>
 
-        <h2>8. Advertising</h2>
-        <p>
-          Currently, the app does not show ads. If ads are added in the future, this Privacy Policy will be updated accordingly.
-        </p>
+        <section id="custom-tasbeeh">
+          <h2>4. Custom Tasbeeh Entries</h2>
+          <p>
+            If the app allows you to add your own custom Tasbeeh or Dhikr text, that information is
+            saved only on your device. It is not sent to us or any third party.
+          </p>
+          <p>
+            You can delete custom Tasbeeh entries inside the app, or you can clear the app data from
+            your device settings.
+          </p>
+        </section>
 
-        <h2>9. Children’s Privacy</h2>
-        <p>
-          Digital Tasbeeh is suitable for general users and does not knowingly collect personal information from children.
-        </p>
+        <section id="permissions">
+          <h2>5. App Permissions</h2>
+          <p>
+            Digital Tasbeeh is designed to require minimal permissions.
+          </p>
+          <ul>
+            <li>
+              <strong>Vibration:</strong> The app may use vibration feedback when you tap the counter
+              or complete a target. This does not collect any personal information.
+            </li>
+            <li>
+              <strong>Internet:</strong> If the app is used as a web app or hosted page, internet may
+              be required to load the app. The app does not use internet access to collect personal data.
+            </li>
+          </ul>
+          <p>
+            The app does not require access to your camera, microphone, contacts, location, photos,
+            SMS, or call logs.
+          </p>
+        </section>
 
-        <h2>10. Data Security</h2>
-        <p>
-          Since the app does not collect or transmit personal data, your saved Tasbeeh progress remains locally on your device. However, users should understand that local storage can be removed if browser/app data is cleared.
-        </p>
+        <section id="third-party">
+          <h2>6. Third-Party Services</h2>
+          <p>
+            Digital Tasbeeh does not currently use third-party analytics, tracking tools, advertising
+            networks, or external data collection services.
+          </p>
+          <p>
+            If third-party services are added in a future version, this Privacy Policy will be updated
+            to explain what services are used and what data they may process.
+          </p>
+        </section>
 
-        <h2>11. Changes to This Privacy Policy</h2>
-        <p>
-          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date.
-        </p>
+        <section id="ads">
+          <h2>7. Advertising</h2>
+          <p>
+            Digital Tasbeeh does not currently display advertisements.
+          </p>
+          <p>
+            If ads are added in the future, this policy will be updated to include information about
+            the advertising provider and any data handling practices related to ads.
+          </p>
+        </section>
 
-        <h2>12. Contact Us</h2>
-        <p>
-          If you have any questions about this Privacy Policy, you can contact us at:
-        </p>
-        <p>
-          <strong>Email:</strong> your-email@example.com
-        </p>
+        <section id="children">
+          <h2>8. Children’s Privacy</h2>
+          <p>
+            Digital Tasbeeh is suitable for general users and does not knowingly collect personal
+            information from children.
+          </p>
+          <p>
+            Since the app does not require accounts or collect personal data, children can use the app
+            without submitting personal information.
+          </p>
+        </section>
+
+        <section id="security">
+          <h2>9. Data Security</h2>
+          <p>
+            We care about user privacy and data safety. Since Digital Tasbeeh does not collect or
+            transmit personal information, there is no personal data stored on our servers.
+          </p>
+          <p>
+            Locally saved app data remains on your device. Please note that local data may be deleted
+            if you uninstall the app, clear browser storage, reset app data, or change devices.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2>10. Data Retention and Deletion</h2>
+          <p>
+            Digital Tasbeeh stores app preferences and Tasbeeh progress locally on your device until
+            you delete or reset the data.
+          </p>
+          <p>You can delete your locally saved data by:</p>
+          <ul>
+            <li>Using the reset option inside the app, if available</li>
+            <li>Deleting custom Tasbeeh entries inside the app</li>
+            <li>Clearing browser storage or app storage from your device settings</li>
+            <li>Uninstalling the app</li>
+          </ul>
+        </section>
+
+        <section id="data-sharing">
+          <h2>11. Data Sharing</h2>
+          <p>
+            We do not sell, rent, trade, or share your personal information with any company,
+            advertiser, organization, or individual.
+          </p>
+          <p>
+            Because the app does not collect personal information, there is no personal data to share.
+          </p>
+        </section>
+
+        <section id="offline-use">
+          <h2>12. Offline Use</h2>
+          <p>
+            Digital Tasbeeh may work offline after it has loaded, depending on the platform or version
+            you are using. Any saved progress remains on your device.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>13. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect improvements, new features,
+            or legal requirements.
+          </p>
+          <p>
+            Any updates will be posted on this page with a new “Last updated” date. You are encouraged
+            to review this page periodically.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>14. Contact Us</h2>
+          <p>
+            If you have questions, concerns, or requests regarding this Privacy Policy, you can contact
+            us at:
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:your-email@example.com">your-email@example.com</a>
+          </p>
+        </section>
       </div>
 
       <footer class="footer">
